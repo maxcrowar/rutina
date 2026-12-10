@@ -136,6 +136,17 @@ function flatten(routine) {
   return steps;
 }
 
+/* Ejercicio de reps alternado: tipo "reps" + por_lado true, con reps numérico. */
+function esAlternadoReps(ej) {
+  return !!ej && ej.tipo === "reps" && ej.por_lado === true && Number.isFinite(repsNumero(ej));
+}
+
+function repsNumero(ej) {
+  if (typeof ej.reps === "number") return ej.reps;
+  if (typeof ej.reps === "string" && ej.reps.trim() !== "") return Number(ej.reps);
+  return NaN;
+}
+
 function dose(ej) {
   if (!ej) return "";
   if (ej.tipo === "pausa") {
@@ -143,7 +154,11 @@ function dose(ej) {
     return ej.segundos ? `${ej.segundos} s` : "Pausa";
   }
   if (ej.por_lado) {
-    if (ej.tipo === "reps") return `${ej.reps} por lado`;
+    if (ej.tipo === "reps") {
+      return Number.isFinite(repsNumero(ej))
+        ? `${ej.reps} por lado, alternando`
+        : `${ej.reps} por lado`;
+    }
     if (ej.segundos) return `${ej.segundos} s por lado`;
   }
   if (ej.tipo === "reps") return `${ej.reps} reps`;
@@ -698,12 +713,15 @@ function renderDay() {
       const details = more.length
         ? `<details class="ex-more"><summary>Cómo</summary>${more.join("")}</details>`
         : "";
-      const doseClass = ej.tipo === "pausa" ? "dose pausa" : "dose";
+      const doseClass = ej.tipo === "pausa" ? "dose pausa"
+        : (esAlternadoReps(ej) ? "dose dose-alterna" : "dose");
       return `<article class="ex">
         <div class="ex-row">
           ${thumbHtml(ej)}
-          <div class="ex-body"><p class="ex-name">${esc(ej.nombre)}</p></div>
-          <span class="${doseClass}">${esc(dose(ej))}</span>
+          <div class="ex-body"><p class="ex-name">${esc(ej.nombre)}</p>${
+            esAlternadoReps(ej) ? `<span class="${doseClass}">${esc(dose(ej))}</span>` : ""
+          }</div>
+          ${esAlternadoReps(ej) ? "" : `<span class="${doseClass}">${esc(dose(ej))}</span>`}
         </div>
         ${details}
       </article>`;
