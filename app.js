@@ -141,6 +141,12 @@ function esAlternadoReps(ej) {
   return !!ej && ej.tipo === "reps" && ej.por_lado === true && Number.isFinite(repsNumero(ej));
 }
 
+/* Por lado que SÍ se divide en lado izquierdo y lado derecho: los de tiempo
+   (ej. estiramiento lateral). Los de reps por lado son alternados y van en un solo paso. */
+function dividePorLado(ej) {
+  return !!ej && !!ej.por_lado && ej.tipo !== "reps";
+}
+
 function repsNumero(ej) {
   if (typeof ej.reps === "number") return ej.reps;
   if (typeof ej.reps === "string" && ej.reps.trim() !== "") return Number(ej.reps);
@@ -493,7 +499,7 @@ function enterStep(opts = {}) {
   markVueltaStart(step);
   const ej = step.ejercicio;
   timer.side = 0;
-  timer.sides = ej.por_lado ? 2 : 1;
+  timer.sides = dividePorLado(ej) ? 2 : 1;
   timer.lastBeepSec = -1;
 
   if (ej.tipo === "reps") {
@@ -603,7 +609,7 @@ function skipCurrent() {
 
 function listo() {
   const step = state.steps[state.stepIndex];
-  if (step && step.ejercicio.por_lado && timer.side === 0) {
+  if (step && dividePorLado(step.ejercicio) && timer.side === 0) {
     timer.side = 1;
     beep(770, 0.16);
     vibrate([50, 70, 50]);
@@ -799,7 +805,7 @@ function renderWorkout(full) {
   if (!step) return;
   const ej = step.ejercicio;
   const canPrev = state.stepIndex > 0;
-  const sideLabel = ej.por_lado
+  const sideLabel = dividePorLado(ej)
     ? (timer.side === 0 ? "Lado izquierdo" : "Lado derecho")
     : "";
 
@@ -807,11 +813,13 @@ function renderWorkout(full) {
   if (timer.mode === "sideswitch") {
     mid = `<div class="wo-timer"><div class="switch-msg"><h3>Cambiá de lado</h3><p class="side-tag">Ahora el lado derecho</p></div></div>`;
   } else if (ej.tipo === "reps") {
-    const unit = ej.por_lado ? "por lado" : "reps";
+    const alternado = esAlternadoReps(ej);
+    const unit = alternado ? "alternando" : (ej.por_lado ? "por lado, alternando" : "reps");
+    const bigNum = alternado ? repsNumero(ej) * 2 : (ej.reps ?? "");
     mid = `<div class="wo-timer">
       <p class="side-tag" id="side-tag">${esc(sideLabel)}</p>
       <div class="reps-box">
-        <div class="reps-num">${esc(String(ej.reps ?? ""))}</div>
+        <div class="reps-num">${esc(String(bigNum))}</div>
         <div class="reps-label">${esc(unit)}</div>
         <div class="reps-clock" id="reps-clock">${formatClock(timer.elapsedMs || 0)}</div>
       </div>
