@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "fecha": "2026-12-24",
+  "titulo": "Jueves 24/12 · Rutina suave",
+  "duracion_min": 15,
+  "nota": "Seguimos en modo suave mientras termina de aflojar el omóplato derecho: respiración, Tai Chi con brazos bajos y piernas suaves, todo de pie. Si tira o molesta, frená y descansá.",
+  "bloques": [
+    {
+      "nombre": "Respiración y soltura (4 min)",
+      "vueltas": 1,
+      "ejercicios": [
+        {
+          "nombre": "Respiración abdominal de pie",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 60,
+          "por_lado": false,
+          "indicacion": "Manos sobre la panza, hombros bajos y flojos; aflojá la espalda alta en cada exhalación.",
+          "respiracion": "Inhalá por la nariz inflando la panza, exhalá lento por la boca.",
+          "imagen": null
+        },
+        {
+          "nombre": "Círculos de cadera",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 90,
+          "por_lado": false,
+          "indicacion": "Pies al ancho de hombros y manos en la cintura sin subir los hombros; círculos lentos y amplios (mitad para cada lado).",
+          "respiracion": "Respirá continuo, sin aguantar el aire.",
+          "imagen": "circulos-de-cadera"
+        },
+        {
+          "nombre": "Giros de cintura suaves",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 90,
+          "por_lado": false,
+          "indicacion": "Rodillas blandas y brazos bajos y sueltos; girá suave desde la cintura sin forzar la espalda alta.",
+          "respiracion": "Respirá parejo acompañando el giro.",
+          "imagen": "giros-de-cintura"
+        }
+      ]
+    },
+    {
+      "nombre": "Tai Chi tranquilo y piernas suaves (8 min)",
+      "vueltas": 1,
+      "ejercicios": [
+        {
+          "nombre": "Transferencia de peso (Tai Chi)",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 120,
+          "por_lado": false,
+          "indicacion": "Pies al ancho de hombros, rodillas blandas y brazos sueltos a los costados; pasá el peso lento de una pierna a la otra sin despegar los pies.",
+          "respiracion": "Inhalá al pasar a un lado, exhalá al volver al otro.",
+          "imagen": "transferencia-de-peso"
+        },
+        {
+          "nombre": "Sentadilla suave (opcional)",
+          "tipo": "reps",
+          "reps": 10,
+          "segundos": null,
+          "por_lado": false,
+          "indicacion": "10 repeticiones lentas en rango cómodo, cola atrás y brazos relajados abajo o en la cintura; si tira la espalda, salteala.",
+          "respiracion": "Inhalá al bajar, exhalá suave al subir.",
+          "imagen": "sentadilla"
+        },
+        {
+          "nombre": "Marcha tranquila en el lugar",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 120,
+          "por_lado": false,
+          "indicacion": "Caminá suave en el lugar levantando apenas las rodillas, apoyo blando y hombros relajados abajo.",
+          "respiracion": "Respirá continuo, sin forzar el ritmo.",
+          "imagen": "rodillas-arriba-marcha"
+        },
+        {
+          "nombre": "Abrir y cerrar bajo (Tai Chi)",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 120,
+          "por_lado": false,
+          "indicacion": "Rodillas blandas y codos pesados; abrí y cerrá las manos lento frente a la panza, sin subir los hombros ni tensar el omóplato.",
+          "respiracion": "Inhalá al abrir, exhalá lento al cerrar.",
+          "imagen": "abrir-y-cerrar"
+        },
+        {
+          "nombre": "Sentadilla suave (opcional)",
+          "tipo": "reps",
+          "reps": 8,
+          "segundos": null,
+          "por_lado": false,
+          "indicacion": "Segunda serie suave de 8 repeticiones lentas, brazos relajados abajo o en la cintura; hacela solo si la primera se sintió cómoda.",
+          "respiracion": "Inhalá al bajar, exhalá suave al subir.",
+          "imagen": "sentadilla"
+        }
+      ]
+    },
+    {
+      "nombre": "Vuelta a la calma (3 min)",
+      "vueltas": 1,
+      "ejercicios": [
+        {
+          "nombre": "Giros de cintura lentos",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 60,
+          "por_lado": false,
+          "indicacion": "Brazos bajos y sueltos, bajando el ritmo de a poco hasta frenar en el centro.",
+          "respiracion": "Respirá suave.",
+          "imagen": "giros-de-cintura"
+        },
+        {
+          "nombre": "Respiración abdominal de pie",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 120,
+          "por_lado": false,
+          "indicacion": "Manos en la panza, rodillas blandas, hombros y mandíbula flojos; alargá un poco la exhalación.",
+          "respiracion": "Inhalá por la nariz, exhalá lento por la boca.",
+          "imagen": null
+        }
+      ]
+    }
+  ]
+}
