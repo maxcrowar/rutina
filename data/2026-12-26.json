@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "fecha": "2026-12-26",
+  "titulo": "Sábado 26/12 · Rutina suave",
+  "duracion_min": 14,
+  "nota": "Sábado suave para retomar tranqui después de Navidad, cuidando el omóplato derecho: respiración, Tai Chi lento con brazos bajos y marcha sin impacto. Si tira o molesta, frená y descansá.",
+  "bloques": [
+    {
+      "nombre": "Respiración y soltura (4 min)",
+      "vueltas": 1,
+      "ejercicios": [
+        {
+          "nombre": "Respiración abdominal de pie",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 60,
+          "por_lado": false,
+          "indicacion": "Manos en la panza, rodillas blandas y hombros sueltos; inflá el abdomen al inhalar y aflojá el pecho al soltar el aire.",
+          "respiracion": "Inhalá por la nariz, exhalá lento por la boca.",
+          "imagen": null
+        },
+        {
+          "nombre": "Círculos de cadera",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 90,
+          "por_lado": false,
+          "indicacion": "Pies al ancho de hombros, manos en la cintura y hombros bajos; dibujá círculos amplios y lentos con la cadera, mitad del tiempo hacia cada lado.",
+          "respiracion": "Respirá continuo y parejo.",
+          "imagen": "circulos-de-cadera"
+        },
+        {
+          "nombre": "Giros de cintura suaves",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 90,
+          "por_lado": false,
+          "indicacion": "Girá el tronco suave de lado a lado desde la cadera, dejando los brazos bajos y completamente flojos, sin forzar la espalda alta.",
+          "respiracion": "Respirá continuo, sin aguantar el aire.",
+          "imagen": "giros-de-cintura"
+        }
+      ]
+    },
+    {
+      "nombre": "Tai Chi lento y piernas suaves (7 min)",
+      "vueltas": 1,
+      "ejercicios": [
+        {
+          "nombre": "Transferencia de peso (Tai Chi)",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 150,
+          "por_lado": false,
+          "indicacion": "Pies al ancho de hombros y rodillas blandas; pasá el peso lento de una pierna a la otra con los brazos relajados a los costados, sin despegar los pies.",
+          "respiracion": "Respirá continuo y tranquilo.",
+          "imagen": "transferencia-de-peso"
+        },
+        {
+          "nombre": "Abrir y cerrar bajo (Tai Chi)",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 150,
+          "por_lado": false,
+          "indicacion": "Rodillas blandas y codos pesados; abrí y cerrá las manos lento frente a la panza, manteniendo los hombros bajos y el omóplato relajado.",
+          "respiracion": "Inhalá al abrir, exhalá lento al cerrar.",
+          "imagen": "abrir-y-cerrar"
+        },
+        {
+          "nombre": "Marcha tranquila en el lugar",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 120,
+          "por_lado": false,
+          "indicacion": "Marchá suave sin impacto, subiendo apenas las rodillas y con los brazos sueltos abajo; ritmo cómodo, sin agitarse.",
+          "respiracion": "Respirá continuo, sin forzar el ritmo.",
+          "imagen": "rodillas-arriba-marcha"
+        }
+      ]
+    },
+    {
+      "nombre": "Vuelta a la calma (3 min)",
+      "vueltas": 1,
+      "ejercicios": [
+        {
+          "nombre": "Giros de cintura lentos",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 60,
+          "por_lado": false,
+          "indicacion": "Brazos bajos y pesados, bajando el ritmo de a poco hasta quedar quieto en el centro.",
+          "respiracion": "Respirá suave.",
+          "imagen": "giros-de-cintura"
+        },
+        {
+          "nombre": "Respiración abdominal de pie",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 120,
+          "por_lado": false,
+          "indicacion": "Manos en la panza, rodillas blandas, hombros y mandíbula flojos; alargá un poco cada exhalación.",
+          "respiracion": "Inhalá por la nariz, exhalá lento por la boca.",
+          "imagen": null
+        }
+      ]
+    }
+  ]
+}
