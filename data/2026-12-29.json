@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "fecha": "2026-12-29",
+  "titulo": "Martes 29/12 · Rutina suave",
+  "duracion_min": 15,
+  "nota": "Seguimos en modo suave cuidando el omóplato derecho: todo de pie, brazos bajos, sin apoyos ni carga en la espalda alta. Si tira o molesta, frená y descansá.",
+  "bloques": [
+    {
+      "nombre": "Respiración y soltura (4 min)",
+      "vueltas": 1,
+      "ejercicios": [
+        {
+          "nombre": "Respiración abdominal de pie",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 60,
+          "por_lado": false,
+          "indicacion": "Manos en la panza, rodillas blandas y hombros sueltos; aflojá la espalda alta en cada exhalación.",
+          "respiracion": "Inhalá por la nariz inflando la panza, exhalá lento por la boca.",
+          "imagen": null
+        },
+        {
+          "nombre": "Transferencia de peso (Tai Chi)",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 90,
+          "por_lado": false,
+          "indicacion": "Rodillas blandas y brazos sueltos a los costados; pasá el peso lento de una pierna a la otra sin despegar los pies.",
+          "respiracion": "Inhalá al pasar a un lado, exhalá al volver al otro.",
+          "imagen": "transferencia-de-peso"
+        },
+        {
+          "nombre": "Círculos de cadera",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 90,
+          "por_lado": false,
+          "indicacion": "Manos en la cintura sin subir los hombros; círculos lentos y amplios, mitad del tiempo para cada lado.",
+          "respiracion": "Respirá continuo, sin aguantar el aire.",
+          "imagen": "circulos-de-cadera"
+        }
+      ]
+    },
+    {
+      "nombre": "Tai Chi tranquilo y piernas suaves (8 min)",
+      "vueltas": 1,
+      "ejercicios": [
+        {
+          "nombre": "Manos de nube bajas (Tai Chi)",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 120,
+          "por_lado": false,
+          "indicacion": "Rodillas blandas; las manos pasan lento a la altura de la panza mientras girás desde la cintura, sin subir los brazos ni los hombros.",
+          "respiracion": "Respirá continuo y parejo, acompañando el giro.",
+          "imagen": "manos-de-nube"
+        },
+        {
+          "nombre": "Sentadilla suave",
+          "tipo": "reps",
+          "reps": 10,
+          "segundos": null,
+          "por_lado": false,
+          "indicacion": "10 lentas en rango cómodo, cola atrás, rodillas en línea con los pies y manos en la cintura; si tira la espalda, salteala.",
+          "respiracion": "Inhalá al bajar, exhalá al subir.",
+          "imagen": "sentadilla"
+        },
+        {
+          "nombre": "Marcha tranquila en el lugar",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 120,
+          "por_lado": false,
+          "indicacion": "Marchá suave sin impacto, subiendo apenas las rodillas, con los brazos sueltos abajo.",
+          "respiracion": "Respirá continuo, sin forzar el ritmo.",
+          "imagen": "rodillas-arriba-marcha"
+        },
+        {
+          "nombre": "Giros de cintura suaves",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 120,
+          "por_lado": false,
+          "indicacion": "Girá el tronco suave desde la cadera con los brazos bajos y flojos, sin forzar la espalda alta.",
+          "respiracion": "Respirá parejo acompañando el giro.",
+          "imagen": "giros-de-cintura"
+        },
+        {
+          "nombre": "Sentadilla suave",
+          "tipo": "reps",
+          "reps": 10,
+          "segundos": null,
+          "por_lado": false,
+          "indicacion": "Segunda serie de 10, igual de lenta; hacela solo si la primera se sintió cómoda.",
+          "respiracion": "Inhalá al bajar, exhalá al subir.",
+          "imagen": "sentadilla"
+        }
+      ]
+    },
+    {
+      "nombre": "Vuelta a la calma (3 min)",
+      "vueltas": 1,
+      "ejercicios": [
+        {
+          "nombre": "Abrir y cerrar bajo (Tai Chi)",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 90,
+          "por_lado": false,
+          "indicacion": "Codos pesados; abrí y cerrá las manos lento frente a la panza, sin subir los hombros ni tensar el omóplato.",
+          "respiracion": "Inhalá al abrir, exhalá lento al cerrar.",
+          "imagen": "abrir-y-cerrar"
+        },
+        {
+          "nombre": "Respiración final de pie",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 90,
+          "por_lado": false,
+          "indicacion": "Quieto, rodillas blandas, ojos cerrados si querés; soltá hombros y omóplatos en cada exhalación.",
+          "respiracion": "Inhalá en 4 tiempos, exhalá en 6, sin forzar.",
+          "imagen": null
+        }
+      ]
+    }
+  ]
+}
