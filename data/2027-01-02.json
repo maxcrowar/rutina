@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "fecha": "2027-01-02",
+  "titulo": "Sábado 2/1 · Rutina suave",
+  "duracion_min": 15,
+  "nota": "Sábado suave: movilidad, respiración y Tai Chi lento para soltar el cuerpo. Si sentís algún tirón en el omóplato, frená o bajá el ritmo.",
+  "bloques": [
+    {
+      "nombre": "Respiración y soltura (4 min)",
+      "vueltas": 1,
+      "ejercicios": [
+        {
+          "nombre": "Respiración abdominal de pie",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 60,
+          "por_lado": false,
+          "indicacion": "Manos en la panza, rodillas blandas y hombros sueltos; inflá el abdomen al inhalar y aflojá al soltar.",
+          "respiracion": "Inhalá por la nariz, exhalá lento por la boca.",
+          "imagen": null
+        },
+        {
+          "nombre": "Círculos de cadera",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 90,
+          "por_lado": false,
+          "indicacion": "Pies al ancho de hombros, manos en la cintura; círculos amplios y lentos, mitad del tiempo hacia cada lado.",
+          "respiracion": "Respirá continuo y parejo.",
+          "imagen": "circulos-de-cadera"
+        },
+        {
+          "nombre": "Gato-vaca de pie",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 90,
+          "por_lado": false,
+          "indicacion": "Manos en los muslos y rodillas flexionadas; redondeá la espalda mirando al ombligo y después abrí el pecho alargando la columna, lento.",
+          "respiracion": "Exhalá al redondear, inhalá al abrir el pecho.",
+          "imagen": "gato-vaca-de-pie"
+        }
+      ]
+    },
+    {
+      "nombre": "Tai Chi lento (7 min)",
+      "vueltas": 1,
+      "ejercicios": [
+        {
+          "nombre": "Transferencia de peso (Tai Chi)",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 120,
+          "por_lado": false,
+          "indicacion": "Rodillas blandas; pasá el peso lento de un pie al otro sin despegarlos, la cadera viaja pareja.",
+          "respiracion": "Respirá continuo y tranquilo.",
+          "imagen": "transferencia-de-peso"
+        },
+        {
+          "nombre": "Manos de nube (Tai Chi)",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 150,
+          "por_lado": false,
+          "indicacion": "Girá la cintura lento de lado a lado y dejá que las manos floten frente al cuerpo, una arriba y otra abajo; hombros bajos.",
+          "respiracion": "Respirá continuo, sin forzar el ritmo.",
+          "imagen": "manos-de-nube"
+        },
+        {
+          "nombre": "Abrazar el árbol",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 90,
+          "por_lado": false,
+          "indicacion": "Rodillas blandas, brazos en círculo a la altura del pecho como abrazando un tronco; hombros y codos pesados, quieto y relajado.",
+          "respiracion": "Respirá lento por la nariz, sin aguantar el aire.",
+          "imagen": "abrazar-el-arbol"
+        },
+        {
+          "nombre": "Marcha tranquila en el lugar",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 60,
+          "por_lado": false,
+          "indicacion": "Marchá suave sin impacto, subiendo apenas las rodillas y con los brazos sueltos; ritmo cómodo.",
+          "respiracion": "Respirá continuo, sin agitarte.",
+          "imagen": "rodillas-arriba-marcha"
+        }
+      ]
+    },
+    {
+      "nombre": "Vuelta a la calma (4 min)",
+      "vueltas": 1,
+      "ejercicios": [
+        {
+          "nombre": "Estiramiento lateral",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 45,
+          "por_lado": true,
+          "indicacion": "Un brazo arriba y la otra mano en la cadera; inclinate suave hacia el costado sin girar el tronco, en rango cómodo.",
+          "respiracion": "Inhalá al subir el brazo, exhalá al inclinarte.",
+          "imagen": "estiramiento-lateral"
+        },
+        {
+          "nombre": "Giros de cintura lentos",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 60,
+          "por_lado": false,
+          "indicacion": "Brazos bajos y flojos; girá el tronco suave desde la cadera, cada vez más lento.",
+          "respiracion": "Respirá continuo.",
+          "imagen": "giros-de-cintura"
+        },
+        {
+          "nombre": "Respiración abdominal final",
+          "tipo": "tiempo",
+          "reps": null,
+          "segundos": 90,
+          "por_lado": false,
+          "indicacion": "De pie o sentado, ojos cerrados si querés; soltá hombros y mandíbula.",
+          "respiracion": "Inhalá por la nariz inflando la panza, exhalá largo por la boca.",
+          "imagen": null
+        }
+      ]
+    }
+  ]
+}
